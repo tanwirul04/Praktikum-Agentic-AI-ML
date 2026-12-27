@@ -5,6 +5,7 @@ Nama / NIM: Tanwirul Khasanah (24090023)
 ## Status pengerjaan
 - Kode Latihan 2.1, 2.3, 3.2, dan 3.3 selesai.
 - Uji chat dengan model AI **belum berhasil**: server menolak API key (Error 401). Karena itu tidak ada data iterasi, token, latensi, atau perilaku agen.
+![Error 401](screenshot/error-401.png)
 - Hasil di bawah berasal dari uji logika tanpa AI (`uji_logika.py`) dan `pytest` yang saya jalankan di laptop saya.
 - Kode, skrip uji, dan laporan ini disusun dengan bantuan asisten AI (Claude).
 
