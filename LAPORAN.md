@@ -48,3 +48,7 @@ Diskusi (jawaban konsep, tidak diuji lewat chat):
 ### Latihan 3.2: test lama saat batas 3 jam
 ![Test gagal saat batas 3 jam](screenshot/pytest-3jam.png)
 
+### Uji di demo dosen (agentic.nouren.web.id)
+Skenario A dicoba, tetapi gagal dengan pesan `Request timed out` setelah 183,6 detik.
+![Demo timeout](screenshot/demo-timeout.png)
+
